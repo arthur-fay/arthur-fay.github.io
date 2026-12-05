@@ -1,6 +1,6 @@
 # Arthur Fay
 
-**Software Engineer · Frontend, Backend & Data Analytics · New York, NY**
+**Backend Software Engineer · Full-Stack (React/TypeScript) · Data · New York, NY**
 
 I build backend tools and data pipelines at Blue Sky Trading, for its wholesale distribution and futures trading businesses. My independent projects show how I test database behavior, build browser interfaces and explain technical tradeoffs.
 
