@@ -37,7 +37,7 @@ A responsive, accessible, dependency-free engineering portfolio served at **http
 
 ## Professional profile
 
-The public headline is *Software Engineer | Python, TypeScript/React, FastAPI, PostgreSQL, REST APIs, CI/CD*. The experience section lists Blue Sky Proprietary Trading Company (**Software Engineer**, March 2026–present, with software development and data analytics responsibilities) and 21st Ave Pharmacy &amp; Medical Supply (**Data Analyst**, March 2020–December 2025). The Inventory Reservations API, ATLAS and the browser labs appear under independent projects.
+The public headline is *Software Engineer | Python, TypeScript/React, FastAPI, PostgreSQL, REST APIs, CI/CD*. The experience section lists Blue Sky Trading (**Backend Software Engineer I**, March 2026–present: backend tools for its wholesale distribution business and data pipelines and dashboards for its funded futures trading business) and 21st Ave Pharmacy &amp; Medical Supply (**Data Analyst**, March 2020–December 2025). The Inventory Reservations API, ATLAS and the browser labs appear under independent projects.
 
 **Education:** both degrees from the latest résumé: Capella University, B.S. in Computer Science, **in progress, expected January 2027**, and Borough of Manhattan Community College (CUNY), A.S. in Computer Science, **August 2024**. They appear in the hero title block, the education card and the about copy; the bachelor's degree is never presented as completed, and the checker and both test suites fail if either entry, its date or the in-progress status changes.
 
