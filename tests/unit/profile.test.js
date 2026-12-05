@@ -55,9 +55,9 @@ describe('the professional record', () => {
     const education = block('education');
     const entries = [...education.matchAll(/<li class="edu-entry">([\s\S]*?)<\/li>/g)].map((m) => text(m[1]));
     assert.equal(entries.length, 2, 'the latest résumé lists the B.S. and the A.S.');
-    assert.match(entries[0], /^In progress · expected Jan 2027 B\.S\. Computer Science Capella University · bachelor's degree in progress, expected January 2027$/);
+    assert.match(entries[0], /^In progress · expected Jan 2027 B\.S\. Computer Science Capella University · bachelor's degree in progress, expected January 2027 · GPA 3\.9$/);
     assert.doesNotMatch(entries[0], /Completed|graduated|earned/i);
-    assert.match(entries[1], /^Completed · Aug 2024 A\.S\. Computer Science Borough of Manhattan Community College ?, City University of New York \(CUNY\) · August 2024$/);
+    assert.match(entries[1], /^Completed · Aug 2024 A\.S\. Computer Science Borough of Manhattan Community College ?, City University of New York \(CUNY\) · August 2024 · GPA 4\.0$/);
     const chips = [...education.matchAll(/<span class="edu-status ([a-z-]+)">/g)].map((m) => m[1]);
     assert.deepEqual(chips, ['edu-status-progress', 'edu-status-done'], 'hatched chip for in progress, solid chip for completed');
     const hero = heroTitleBlock();
@@ -79,7 +79,7 @@ describe('the professional record', () => {
     assert.match(t, /Funded futures trading \(Blue Sky Proprietary Trading, its trading business\)/);
     assert.match(t, /Data Analyst 21st Ave Pharmacy & Medical Supply · New York, NY/);
     assert.doesNotMatch(index, /Pharmacy Technician/, 'the former public title is superseded');
-    for (const competency of ['detection rules', 'inventory shortages, delayed orders and unresolved exceptions', 'ranked them by severity', 'HIPAA', 'audit-ready']) {
+    for (const competency of ['detection rules', 'inventory shortages, delayed orders and unresolved exceptions', 'ranked them by severity', 'HIPAA', 'audit-ready', 'PrimeRx', 'SQL, Python and Excel', 'Power BI reports']) {
       assert.ok(t.includes(competency), `the analyst role states: ${competency}`);
     }
   });
