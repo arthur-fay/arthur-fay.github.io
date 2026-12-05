@@ -859,7 +859,7 @@ describe('portfolio: recruiter path and evidence-based claims', () => {
       const hero = (await page.locator('.hero-copy').innerText()).toLowerCase();
       assert.ok(hero.includes('software engineer'), 'the hero names the kind of engineer');
       for (const term of ['python', 'typescript/react', 'fastapi', 'postgresql', 'rest apis', 'ci/cd']) assert.ok(hero.includes(term), `the hero names ${term}`);
-      assert.ok(hero.includes('blue sky proprietary trading company'), 'the title block identifies the current employer');
+      assert.ok(hero.includes('blue sky trading'), 'the title block identifies the current employer');
     } finally {
       await close();
     }

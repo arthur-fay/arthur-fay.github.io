@@ -70,12 +70,13 @@ describe('the professional record', () => {
   it('states the confirmed job titles, employers and dates', () => {
     const record = block('experience');
     const titles = [...record.matchAll(/<h3 id="record-[a-z]+">([^<]+)<small>/g)].map((m) => m[1].trim());
-    assert.deepEqual(titles, ['Software Engineer', 'Data Analyst', 'Software & analytics projects'].map((t) => t.replace('&', '&amp;')));
+    assert.deepEqual(titles, ['Backend Software Engineer I', 'Data Analyst', 'Software & analytics projects'].map((t) => t.replace('&', '&amp;')));
     const dates = [...record.matchAll(/<span class="record-dates">([^<]+)<\/span>/g)].map((m) => m[1]);
     assert.deepEqual(dates, ['Mar 2026 — Present', 'Mar 2020 — Dec 2025', 'Jul 2026 — Present']);
     const t = text(record);
-    assert.match(t, /Software Engineer Blue Sky Proprietary Trading Company/);
-    assert.match(t, /Work across software development and data analytics at a funded futures trading company/);
+    assert.match(t, /Backend Software Engineer I Blue Sky Trading · New York, NY/);
+    assert.match(t, /Wholesale distribution: fixed the client invoicing system/);
+    assert.match(t, /Funded futures trading \(Blue Sky Proprietary Trading, its trading business\)/);
     assert.match(t, /Data Analyst 21st Ave Pharmacy & Medical Supply · New York, NY/);
     assert.doesNotMatch(index, /Pharmacy Technician/, 'the former public title is superseded');
     for (const competency of ['detection rules', 'inventory shortages, delayed orders and unresolved exceptions', 'ranked them by severity', 'HIPAA', 'audit-ready']) {
@@ -86,7 +87,7 @@ describe('the professional record', () => {
   it('keeps the hero title block consistent with the record and the résumé headline', () => {
     const hero = heroTitleBlock();
     const record = text(block('experience'));
-    for (const fact of ['Software Engineer', 'Blue Sky Proprietary Trading Company', 'Capella University', 'August 2024', 'January 2027']) {
+    for (const fact of ['Backend Software Engineer I', 'Blue Sky Trading', 'Capella University', 'August 2024', 'January 2027']) {
       assert.ok(hero.includes(fact) && record.includes(fact), `${fact} appears in the hero and the record`);
     }
     assert.match(hero, /since March 2026/);
@@ -107,13 +108,13 @@ describe('the professional record', () => {
     const hero = index.match(/<div class="hero-copy">([\s\S]*?)<\/div>\s*<figure class="hero-figure/)[1];
     assert.ok(hero.indexOf('class="hero-roleline"') < hero.indexOf('id="hero-title"'), 'role is immediately visible before the editorial headline');
     const heroCopy = text(index.match(/<p class="hero-description">[\s\S]*?<\/p>/)[0]);
-    assert.match(heroCopy, /^I work across software engineering and data analytics at Blue Sky Proprietary Trading Company\./);
+    assert.match(heroCopy, /^I build backend tools and data pipelines at Blue Sky Trading, for its wholesale distribution and futures trading businesses\./);
     assert.match(heroCopy, /ATLAS/);
     assert.match(heroCopy, /My independent work includes a PostgreSQL inventory API tested under concurrent requests/);
     assert.ok(heroCopy.split(/\s+/).length <= 65, 'the desktop summary is concise enough to scan');
     const about = text(block('about'));
     assert.match(about, /A software engineer, building to be inspected\./);
-    assert.match(about, /a software engineer in New York\. My role at Blue Sky Proprietary Trading Company combines software development and analytics\./);
+    assert.match(about, /a software engineer in New York\. At Blue Sky Trading I build backend tools for its wholesale distribution business and data pipelines for its futures trading business\./);
     assert.match(about, /more than five years as a data analyst working with HIPAA-regulated pharmacy data/);
     const fields = [...block('about').matchAll(/<li><span class="field-index"[^>]*>\d\d<\/span>([^<]+)<\/li>/g)].map((m) => m[1].replace(/&amp;/g, '&'));
     assert.deepEqual(fields, ['Backend services & REST APIs', 'Database engineering & SQL', 'Frontend development & accessible interfaces', 'Automated testing & CI/CD', 'Forecasting research & analytics', 'Interactive engineering labs']);
