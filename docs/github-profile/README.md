@@ -22,8 +22,8 @@ All four labs run in your browser. The Inventory API runs locally with synthetic
 ## Experience & education
 
 - **Backend Software Engineer I, Blue Sky Trading** · March 2026–present. Wholesale distribution: client invoicing, driver delivery tracking, equipment failures ranked by downtime, and ERP-integrated inventory apps (Python, Java, PostgreSQL). Funded futures trading: Python and SQL data pipelines, plus P&L, drawdown and rule-breach dashboards.
-- **Data Analyst, 21st Ave Pharmacy & Medical Supply** · March 2020–December 2025. Inventory exceptions, severity-based prioritization and data integrity for HIPAA-regulated records.
-- **B.S. Computer Science, Capella University** · In progress, expected January 2027.
-- **A.S. Computer Science, Borough of Manhattan Community College (CUNY)** · August 2024.
+- **Data Analyst, 21st Ave Pharmacy & Medical Supply** · March 2020–December 2025. Inventory exceptions, severity-based prioritization and data integrity for HIPAA-regulated records; SQL, Python, Excel and Power BI analysis of PrimeRx pharmacy data.
+- **B.S. Computer Science, Capella University** · In progress, expected January 2027 · GPA 3.9.
+- **A.S. Computer Science, Borough of Manhattan Community College (CUNY)** · August 2024 · GPA 4.0.
 
 Open to software engineering roles across frontend, backend and full-stack development.
