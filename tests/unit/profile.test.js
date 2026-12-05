@@ -104,7 +104,7 @@ describe('the professional record', () => {
     for (const property of ['og:description', 'twitter:description']) assert.ok(head.includes(`${property}" content="Software engineer (Python, TypeScript/React, FastAPI, PostgreSQL, REST APIs, CI/CD).`), property);
     assert.doesNotMatch(head, /Backend Software Engineer/, 'the job title is not used as the public headline');
     const heroRole = text(index.match(/<p class="hero-roleline">[\s\S]*?<\/p>/)[0]);
-    assert.match(heroRole, /Software Engineer \/ Python · TypeScript\/React · FastAPI · PostgreSQL/);
+    assert.match(heroRole, /Backend Software Engineer \/ Python · PostgreSQL · FastAPI · TypeScript\/React/);
     const hero = index.match(/<div class="hero-copy">([\s\S]*?)<\/div>\s*<figure class="hero-figure/)[1];
     assert.ok(hero.indexOf('class="hero-roleline"') < hero.indexOf('id="hero-title"'), 'role is immediately visible before the editorial headline');
     const heroCopy = text(index.match(/<p class="hero-description">[\s\S]*?<\/p>/)[0]);
