@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="English Backbone">
+  <rect width="512" height="512" rx="112" fill="#2443b8"/>
+  <g fill="#ffffff">
+    <rect x="166" y="72" width="180" height="56" rx="28"/>
+    <rect x="136" y="150" width="240" height="56" rx="28"/>
+    <rect x="166" y="306" width="180" height="56" rx="28"/>
+    <rect x="196" y="384" width="120" height="56" rx="28"/>
+  </g>
+  <rect x="116" y="228" width="280" height="56" rx="28" fill="#ff5d6c"/>
+</svg>
